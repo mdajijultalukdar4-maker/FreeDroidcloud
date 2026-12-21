@@ -26,3 +26,4 @@ jobs:
 
       - name: Build Android APK
         run: eas build --platform android --profile preview --non-interactive --no-wait
+run:24/7 nonstop 
